@@ -1,0 +1,25 @@
+:root {
+  /* Colors */
+  --bg-main: #fafafa;
+  --bg-secondary: #ffffff;
+
+  --text-main: #111827;
+  --text-muted: #6b7280;
+
+  --accent: #f59e0b;
+  --accent-light: #fde68a;
+
+  /* Typography */
+  --font-main: "Inter", "Segoe UI", system-ui, sans-serif;
+
+  /* Layout */
+  --max-width: 1200px;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-main);
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  line-height: 1.6;
+}
